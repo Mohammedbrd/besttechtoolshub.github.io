@@ -1,0 +1,63 @@
+BestTechToolsHub — Content Expansion Package
+=============================================
+
+WHAT IS INSIDE THIS ZIP
+-----------------------
+- 24 product reviews expanded to long, original pages (features, pros/cons, pricing
+  logic, who it suits, alternatives table, setup walkthrough, common mistakes, FAQ,
+  related guides). Newest pages: intego-review.html (Intego Mac antivirus) and
+  lalal-ai-review.html (LALAL.AI AI stem separator).
+- 12 new long-form guides (comparisons, buying guides, tutorials) + guides.html hub page.
+- Updated index.html, reviews.html, about.html, contact.html with a Guides menu link and original editorial copy.
+- sitemap.xml (lists every page, including the older pages already live on the site).
+- ads.txt (the same authorized AdSense file; uploading it keeps ads.txt "Autorisé").
+- All existing AdSense, GA4 (G-DV9SVPC1WR), verification, and Clarity code preserved on every page.
+- No broken or removed affiliate links; the old invalid Amazon tag was already removed site-wide.
+
+STEP-BY-STEP: UPLOAD TO GITHUB (no technical skills needed)
+-----------------------------------------------------------
+1. Unzip this folder on your computer (keep all files together).
+2. Open https://github.com/Mohammedbrd/besttechtoolshub.github.io in your browser and log in.
+3. Click the "Add file" button (top right) -> "Upload files".
+4. Drag ALL the .html files, sitemap.xml, and ads.txt from this unzipped folder into the browser window.
+   If GitHub asks to replace existing files with the same name, choose "Replace".
+5. Scroll down, leave the default commit message, click "Commit changes".
+6. Wait 1-2 minutes, then open https://besttechtoolshub.com and press Ctrl+F5 (hard refresh)
+   to confirm the new pages appear. Click the new "Guides" menu item to check guides.html.
+
+AFTER UPLOAD: LET GOOGLE INDEX THE NEW CONTENT
+-----------------------------------------------
+7. Open Google Search Console (https://search.google.com/search-console), select
+   besttechtoolshub.com.
+8. Sitemaps menu -> submit sitemap.xml if not already present.
+9. Use "URL inspection" for a few new pages (e.g. guides.html and one blog-*.html page)
+   and click "Request indexing" for each.
+10. Wait several days to 2 weeks for Google to crawl and index the new pages. Check the
+    "Pages" report: the new URLs should appear before you do anything else.
+
+ONLY THEN — ADMISSION REVIEW (READ CAREFULLY)
+---------------------------------------------
+11. Do NOT click "Request review" in AdSense immediately after uploading. The rejection
+    reason was "low-value information content"; Google must first SEE and INDEX the new
+    long content. Requesting review too early can lead to another rejection.
+12. Once Search Console shows the new pages indexed (and roughly 30+ substantial pages
+    are live), open AdSense -> Sites -> besttechtoolshub.com -> Request review.
+
+OTHER REMINDERS
+---------------
+- Never click your own ads, and do not buy traffic (bot or paid clicks risk AdSense ban).
+- The zip includes ads.txt unchanged; the other older live pages (abelssoft, directdeals,
+  best-ai-tools-2026, blog-free-software-myth, blog-subscription-traps) are already on GitHub
+  and do not need to be uploaded again.
+- The contact form still uses a placeholder Formspree address; when you create a free
+  Formspree form, replace the action URL in contact.html with your own form link.
+- The new intego-review.html currently links to the official Intego site. Once your CJ
+  Affiliate (program ID 3519202) deep link is approved, open intego-review.html and
+  replace the two https://www.intego.com/ button URLs with your CJ deep link (the HTML
+  comment above the first button marks the spot). No CJ link was invented in this file.
+- The new lalal-ai-review.html already uses your CJ link (program 6203392,
+  https://www.dpbolvw.net/click-101913954-15384505) in all three buttons; leave it
+  unchanged unless CJ issues a new deep link for this program.
+- This zip contains website files only; the .py files in the working folder are not needed
+  for upload and are intentionally left out of this archive.
+- Second phase (cargadgetfinds.com) comes after this site's review succeeds.
