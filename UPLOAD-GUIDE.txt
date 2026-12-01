@@ -51,10 +51,9 @@ OTHER REMINDERS
   and do not need to be uploaded again.
 - The contact form still uses a placeholder Formspree address; when you create a free
   Formspree form, replace the action URL in contact.html with your own form link.
-- The new intego-review.html currently links to the official Intego site. Once your CJ
-  Affiliate (program ID 3519202) deep link is approved, open intego-review.html and
-  replace the two https://www.intego.com/ button URLs with your CJ deep link (the HTML
-  comment above the first button marks the spot). No CJ link was invented in this file.
+- The new intego-review.html already uses your CJ link (program 3519202,
+  https://www.kqzyfj.com/click-101913954-11133258) in all three buttons; leave it
+  unchanged unless CJ issues a new deep link for this program.
 - The new lalal-ai-review.html already uses your CJ link (program 6203392,
   https://www.dpbolvw.net/click-101913954-15384505) in all three buttons; leave it
   unchanged unless CJ issues a new deep link for this program.
