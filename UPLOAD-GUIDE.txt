@@ -16,12 +16,34 @@ WHAT IS INSIDE THIS ZIP
 - All existing AdSense, GA4 (G-DV9SVPC1WR), verification, and Clarity code preserved on every page.
 - No broken or removed affiliate links; the old invalid Amazon tag was already removed site-wide.
 
+SEO FIX PACKAGE INCLUDED IN THIS ZIP (technical layer)
+----------------------------------------------------
+- robots.txt: allows crawling and points Google to sitemap.xml.
+- 404.html: branded not-found page with links back to hubs (noindex, safe to upload).
+- snippets/affiliate-link-tagger.js and snippets/ga4-affiliate-events.js: loaded on
+  every page; they tag outbound affiliate links with rel="sponsored noopener" and send
+  affiliate_click events to the existing GA4 property. Keep the snippets folder next to
+  the HTML files at the repository root; do not rename it.
+- seo-reference/: editorial notes only (not uploaded to the site): page-meta-patches.csv,
+  internal-link-map.csv, editorial-checklist.md. You can leave this folder out of GitHub.
+- Added on every page: self-referencing canonical, meta description, robots index/follow,
+  Open Graph and Twitter tags, one content H1 per page, and JSON-LD schema (Review,
+  Article, FAQPage from the visible FAQ, BreadcrumbList, CollectionPage, WebSite).
+  No fake star ratings were added; aggregateRating stays out until real scores exist.
+- sitemap.xml now includes a <lastmod> date on every URL.
+- Page titles were kept as written; the external audit's shorter draft titles were not
+  applied because the current titles are descriptive and already indexed candidates.
+- Remaining editorial work (author byline, screenshots, scoring table, newsletter box,
+  topic-cluster internal links) is listed in seo-reference/editorial-checklist.md and is
+  deliberately not faked in this zip.
+
 STEP-BY-STEP: UPLOAD TO GITHUB (no technical skills needed)
 -----------------------------------------------------------
 1. Unzip this folder on your computer (keep all files together).
 2. Open https://github.com/Mohammedbrd/besttechtoolshub.github.io in your browser and log in.
 3. Click the "Add file" button (top right) -> "Upload files".
-4. Drag ALL the .html files, sitemap.xml, and ads.txt from this unzipped folder into the browser window.
+4. Drag ALL the .html files, robots.txt, sitemap.xml, ads.txt, 404.html, and the snippets/
+   folder from this unzipped folder into the browser window. Leave seo-reference/ out.
    If GitHub asks to replace existing files with the same name, choose "Replace".
 5. Scroll down, leave the default commit message, click "Commit changes".
 6. Wait 1-2 minutes, then open https://besttechtoolshub.com and press Ctrl+F5 (hard refresh)
