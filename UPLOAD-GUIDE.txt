@@ -3,12 +3,12 @@ BestTechToolsHub — Content Expansion Package
 
 WHAT IS INSIDE THIS ZIP
 -----------------------
-- 26 product reviews expanded to long, original pages (features, pros/cons, pricing
+- 27 product reviews expanded to long, original pages (features, pros/cons, pricing
   logic, who it suits, alternatives table, setup walkthrough, common mistakes, FAQ,
   related guides). Newest pages: intego-review.html (Intego Mac antivirus),
   lalal-ai-review.html (LALAL.AI stem separator), movavi-review.html (Movavi
-  editor, converter, and recorder), and mrkey-shop-review.html (Mr Key Shop
-  digital software license store).
+  editor, converter, and recorder), mrkey-shop-review.html (Mr Key Shop digital
+  license store), and minitool-review.html (MiniTool disk, recovery, backup utilities).
 - 12 new long-form guides (comparisons, buying guides, tutorials) + guides.html hub page.
 - Updated index.html, reviews.html, about.html, contact.html with a Guides menu link and original editorial copy.
 - sitemap.xml (lists every page, including the older pages already live on the site).
@@ -86,6 +86,9 @@ OTHER REMINDERS
   unchanged unless CJ issues a new deep link for this program.
 - The new mrkey-shop-review.html already uses your CJ link (program 5867186,
   https://www.anrdoezrs.net/click-101913954-16946999) in all three buttons; leave it
+  unchanged unless CJ issues a new deep link for this program.
+- The new minitool-review.html already uses your CJ link (program 6431077,
+  https://www.dpbolvw.net/click-101913954-15564479) in all three buttons; leave it
   unchanged unless CJ issues a new deep link for this program.
 - This zip contains website files only; the .py files in the working folder are not needed
   for upload and are intentionally left out of this archive.
