@@ -209,22 +209,10 @@ code{background:#f1f5f9;padding:.15rem .4rem;border-radius:5px;font-size:.9em}
 
         <div class="card">
             <h3>Send a message</h3>
-            <form action="https://formspree.io/f/your-form-id-here" method="POST" style="max-width:600px;">
-                <div style="margin-bottom:1.2rem;">
-                    <label style="display:block; margin-bottom:0.5rem; font-weight:600; color:var(--ink);" for="name">Your Name</label>
-                    <input type="text" name="name" id="name" required style="width:100%; padding:0.8rem; border:1px solid var(--line); border-radius:8px; font-size:1rem; font-family:inherit;">
-                </div>
-                <div style="margin-bottom:1.2rem;">
-                    <label style="display:block; margin-bottom:0.5rem; font-weight:600; color:var(--ink);" for="email">Your Email</label>
-                    <input type="email" name="email" id="email" required style="width:100%; padding:0.8rem; border:1px solid var(--line); border-radius:8px; font-size:1rem; font-family:inherit;">
-                </div>
-                <div style="margin-bottom:1.2rem;">
-                    <label style="display:block; margin-bottom:0.5rem; font-weight:600; color:var(--ink);" for="message">Message</label>
-                    <textarea name="message" id="message" rows="6" required style="width:100%; padding:0.8rem; border:1px solid var(--line); border-radius:8px; font-size:1rem; font-family:inherit;"></textarea>
-                </div>
-                <button type="submit" class="btn" style="width:100%;">Send Message</button>
-            </form>
-            <p style="margin-top:1.2rem;">Or email directly: <a href="mailto:contact@besttechtoolshub.com">contact@besttechtoolshub.com</a></p>
+            <div style="background:var(--bg-soft,#f8fafc);border:1px solid var(--line,#e2e8f0);border-radius:14px;padding:1.4rem 1.6rem;max-width:600px;">
+                <p style="margin-bottom:.9rem;">Send your note by email — include the tool name, your device or system, and the task you are trying to solve.</p>
+                <a href="mailto:contact@besttechtoolshub.com?subject=Question%20for%20BestTechToolsHub" class="btn" style="display:inline-block;">Email contact@besttechtoolshub.com &rarr;</a>
+            </div>
         </div>
 
         <h2>Questions That Help Most</h2>
@@ -258,7 +246,14 @@ code{background:#f1f5f9;padding:.15rem .4rem;border-radius:5px;font-size:.9em}
 
         <p>When you send a message, the reply usually starts from the closest published page — a review, a comparison guide, or a setup tutorial — so that the answer matches what the site already teaches. Browse the <a href="reviews.html">full reviews list</a> or open the <a href="guides.html">guides hub</a> while waiting for a response; most choices become clearer once the criteria on those pages are applied to your own device and task.</p>
     </main>
-    <footer><p>&copy; 2026 BestTechToolsHub</p></footer>
+    <footer><p>&copy; 2026 BestTechToolsHub</p>
+        <nav class="footer-links" aria-label="Site policy links" style="margin-top:0.8rem;display:flex;flex-wrap:wrap;gap:1rem;justify-content:center;font-size:0.88rem;">
+          <a href="privacy-policy.html" style="color:inherit;text-decoration:underline;">Privacy Policy</a>
+          <a href="disclaimer.html" style="color:inherit;text-decoration:underline;">Affiliate Disclosure</a>
+          <a href="about.html" style="color:inherit;text-decoration:underline;">About</a>
+          <a href="contact.html" style="color:inherit;text-decoration:underline;">Contact</a>
+        </nav>
+    </footer>
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
